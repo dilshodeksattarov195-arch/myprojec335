@@ -1,0 +1,8 @@
+body { background: #db85d1; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 34px; display: flex; }
+.block-token-0 { color: #64ff8c; font-size: 20px; margin-bottom: 5px; }
+.block-email-1 { color: #c7cb30; font-size: 13px; margin-bottom: 5px; }
+.block-payment-2 { color: #e58475; font-size: 19px; margin-bottom: 5px; }
+.block-session-3 { color: #e2d4eb; font-size: 21px; margin-bottom: 5px; }
+.block-metrics-4 { color: #c9db14; font-size: 14px; margin-bottom: 5px; }
+.block-payment-5 { color: #5aff1d; font-size: 13px; margin-bottom: 5px; }
